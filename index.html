@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101629">
+  <meta name="description" content="A little Christmas quiz, made with love just for you.">
+  <title>A Little Christmas Love Quiz</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="sky-glow" aria-hidden="true"></div>
+  <div id="snow" class="snow" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="Christmas Love Quiz home"><span class="brand-heart" aria-hidden="true">♥</span> A LITTLE LOVE NOTE</a>
+      <span class="season-label"><span class="season-dot" aria-hidden="true"></span> MADE FOR CHRISTMAS</span>
+    </header>
+
+    <section class="screen active" id="home" aria-labelledby="home-title">
+      <div class="hero-card">
+        <div class="hero-art" aria-hidden="true">
+          <span class="moon"></span><span class="star star-one">✦</span><span class="star star-two">✧</span>
+          <span class="tree tree-back">♠</span><span class="tree">♠</span>
+          <span class="tiny-heart">♥</span>
+        </div>
+        <p class="eyebrow">A tiny adventure for my favorite person</p>
+        <h1 id="home-title">All I want<br>for Christmas <em>is you.</em></h1>
+        <p class="intro">A little quiz, a little Christmas magic, and a whole lot of love. Ready to see how well you know what's in my heart?</p>
+        <button class="button button-primary" type="button" data-go="profile">Let’s begin <span aria-hidden="true">→</span></button>
+        <p class="under-button"><span aria-hidden="true">♡</span> Just you, me, and a little holiday magic</p>
+      </div>
+      <div class="bottom-note">A LOVE STORY, WRAPPED IN SNOW <span aria-hidden="true">✦</span></div>
+    </section>
+
+    <section class="screen" id="profile" aria-labelledby="profile-title" hidden>
+      <div class="form-card">
+        <div class="step-label"><span>01</span><span class="step-line"></span><span>04</span></div>
+        <div class="ornament" aria-hidden="true">♡</div>
+        <p class="eyebrow">Before the magic begins</p>
+        <h2 id="profile-title">This little story<br>is <em>about you.</em></h2>
+        <p class="intro">Tell me who I get to call the luckiest person in the world.</p>
+        <form id="profile-form">
+          <label for="name">Your lovely name</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="What should I call you?" maxlength="40" required>
+          <label for="birthday">Your birthday</label>
+          <input id="birthday" name="birthday" type="date" autocomplete="bday" required>
+          <p class="privacy-note">Just for this moment—your details stay right here in your browser.</p>
+          <button class="button button-primary" type="submit">That’s me <span aria-hidden="true">→</span></button>
+        </form>
+        <button class="text-button" type="button" data-go="home">← Back to the beginning</button>
+      </div>
+    </section>
+
+    <section class="screen" id="question-one" aria-labelledby="question-one-title" hidden>
+      <div class="quiz-card">
+        <div class="step-label"><span>02</span><span class="step-line"></span><span>04</span></div>
+        <div class="question-icon" aria-hidden="true">❄</div>
+        <p class="eyebrow">A question from the heart</p>
+        <p class="question-count">QUESTION ONE</p>
+        <h2 id="question-one-title">What’s my favorite part<br>of <em>Christmas?</em></h2>
+        <p class="question-hint">Pick the answer that feels most like us.</p>
+        <div class="answers" role="group" aria-label="Answers to question one">
+          <button class="answer" type="button" data-question="one" data-correct="false"><span class="answer-letter">A</span> The presents under the tree</button>
+          <button class="answer" type="button" data-question="one" data-correct="true"><span class="answer-letter">B</span> Getting to spend it with you</button>
+          <button class="answer" type="button" data-question="one" data-correct="false"><span class="answer-letter">C</span> The twinkling lights everywhere</button>
+        </div>
+        <p class="feedback" id="feedback-one" aria-live="polite"></p>
+        <button class="text-button" type="button" data-go="profile">← Back</button>
+      </div>
+    </section>
+
+    <section class="screen" id="question-two" aria-labelledby="question-two-title" hidden>
+      <div class="quiz-card">
+        <div class="step-label"><span>03</span><span class="step-line"></span><span>04</span></div>
+        <div class="question-icon" aria-hidden="true">♡</div>
+        <p class="eyebrow">You’re doing wonderfully, <span data-name>love</span></p>
+        <p class="question-count">QUESTION TWO</p>
+        <h2 id="question-two-title">What would make my<br>Christmas wish <em>come true?</em></h2>
+        <p class="question-hint">One last little question, sweetheart.</p>
+        <div class="answers" role="group" aria-label="Answers to question two">
+          <button class="answer" type="button" data-question="two" data-correct="false"><span class="answer-letter">A</span> A mountain of gingerbread cookies</button>
+          <button class="answer" type="button" data-question="two" data-correct="false"><span class="answer-letter">B</span> A sleigh ride with Santa</button>
+          <button class="answer" type="button" data-question="two" data-correct="true"><span class="answer-letter">C</span> A lifetime of little moments with you</button>
+        </div>
+        <p class="feedback" id="feedback-two" aria-live="polite"></p>
+        <button class="text-button" type="button" data-go="question-one">← Back</button>
+      </div>
+      <div class="reveal" id="reveal" hidden aria-live="polite">
+        <div class="reveal-sparkle" aria-hidden="true">✦</div>
+        <p class="eyebrow">And my wish came true</p>
+        <h2>Merry Christmas,<br><em><span data-name>love</span>.</em></h2>
+        <p class="reveal-copy">You are my favorite gift, my favorite place, and my favorite part of every season. I can’t wait for all the Christmases still to come with you.</p>
+        <p class="birthday-line">And when <span data-name>you</span> have a birthday, I hope it’s as wonderful as you are. ♡</p>
+        <button class="button button-primary" id="restart" type="button">Let’s do it again <span aria-hidden="true">↻</span></button>
+        <p class="final-signoff">All my love, always <span aria-hidden="true">♥</span></p>
+      </div>
+    </section>
+
+    <footer class="site-footer"><span>MADE WITH <span class="footer-heart" aria-label="love">♥</span> AND A LITTLE CHRISTMAS MAGIC</span><span class="footer-year" id="year"></span></footer>
+  </main>
+</body>
+</html>
